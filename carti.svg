@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="560" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="560" fill="#f5f1e8"/>
+
+  <!-- RÂNDUL 1 -->
+
+  <!-- Carte 1: Creangă - Amintiri din copilărie -->
+  <rect x="20" y="20" width="100" height="160" fill="#d4a574" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="22" y="22" width="96" height="156" fill="#e8d7c3" stroke="#8b4513" stroke-width="1"/>
+  <text x="70" y="80" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Amintiri din</text>
+  <text x="70" y="100" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">copilărie</text>
+  <text x="70" y="160" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">Ion Creangă</text>
+
+  <!-- Carte 2: Zamfirescu - Viață la țară -->
+  <rect x="140" y="20" width="100" height="160" fill="#c9a876" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="142" y="22" width="96" height="156" fill="#ddc89b" stroke="#8b4513" stroke-width="1"/>
+  <text x="190" y="80" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Viață la</text>
+  <text x="190" y="100" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Țară</text>
+  <text x="190" y="160" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">D. Zamfirescu</text>
+
+  <!-- Carte 3: Caragiale - O Noapte Furtuoasă -->
+  <rect x="260" y="20" width="100" height="160" fill="#bfa08e" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="262" y="22" width="96" height="156" fill="#d4baa4" stroke="#8b4513" stroke-width="1"/>
+  <text x="310" y="80" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">O Noapte</text>
+  <text x="310" y="100" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Furtuoasă</text>
+  <text x="310" y="160" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">I. L. Caragiale</text>
+
+  <!-- Carte 4: Rebreanu - Ion -->
+  <rect x="380" y="20" width="100" height="160" fill="#b39a8a" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="382" y="22" width="96" height="156" fill="#cbbaa4" stroke="#8b4513" stroke-width="1"/>
+  <text x="430" y="90" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#8b4513" text-anchor="middle">Ion</text>
+  <text x="430" y="160" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">Liviu Rebreanu</text>
+
+  <!-- RÂNDUL 2 -->
+
+  <!-- Carte 5: Creangă - Harap Alb -->
+  <rect x="20" y="200" width="100" height="160" fill="#d4a574" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="22" y="202" width="96" height="156" fill="#e8d7c3" stroke="#8b4513" stroke-width="1"/>
+  <text x="70" y="270" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Harap Alb</text>
+  <text x="70" y="330" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">Ion Creangă</text>
+
+  <!-- Carte 6: Zamfirescu - Țanase Scatiu -->
+  <rect x="140" y="200" width="100" height="160" fill="#c9a876" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="142" y="202" width="96" height="156" fill="#ddc89b" stroke="#8b4513" stroke-width="1"/>
+  <text x="190" y="270" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#8b4513" text-anchor="middle">Țanase</text>
+  <text x="190" y="290" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#8b4513" text-anchor="middle">Scatiu</text>
+  <text x="190" y="330" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">D. Zamfirescu</text>
+
+  <!-- Carte 7: Caragiale - O Scrisoare Pierdută -->
+  <rect x="260" y="200" width="100" height="160" fill="#bfa08e" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="262" y="202" width="96" height="156" fill="#d4baa4" stroke="#8b4513" stroke-width="1"/>
+  <text x="310" y="270" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#8b4513" text-anchor="middle">O Scrisoare</text>
+  <text x="310" y="290" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#8b4513" text-anchor="middle">Pierdută</text>
+  <text x="310" y="330" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">I. L. Caragiale</text>
+
+  <!-- Carte 8: Rebreanu - Pădurea spânzuraților -->
+  <rect x="380" y="200" width="100" height="160" fill="#b39a8a" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="382" y="202" width="96" height="156" fill="#cbbaa4" stroke="#8b4513" stroke-width="1"/>
+  <text x="430" y="270" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#8b4513" text-anchor="middle">Pădurea</text>
+  <text x="430" y="290" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#8b4513" text-anchor="middle">spânzuraților</text>
+  <text x="430" y="330" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">L. Rebreanu</text>
+
+  <!-- RÂNDUL 3 -->
+
+  <!-- Carte 9: Creangă - Povești -->
+  <rect x="20" y="380" width="100" height="160" fill="#d4a574" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="22" y="382" width="96" height="156" fill="#e8d7c3" stroke="#8b4513" stroke-width="1"/>
+  <text x="70" y="450" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Povești</text>
+  <text x="70" y="510" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">Ion Creangă</text>
+
+  <!-- Carte 10: Zamfirescu - Anna -->
+  <rect x="140" y="380" width="100" height="160" fill="#c9a876" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="142" y="382" width="96" height="156" fill="#ddc89b" stroke="#8b4513" stroke-width="1"/>
+  <text x="190" y="450" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Anna</text>
+  <text x="190" y="510" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">D. Zamfirescu</text>
+
+  <!-- Carte 11: Caragiale - D-ale Carnavalului -->
+  <rect x="260" y="380" width="100" height="160" fill="#bfa08e" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="262" y="382" width="96" height="156" fill="#d4baa4" stroke="#8b4513" stroke-width="1"/>
+  <text x="310" y="450" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#8b4513" text-anchor="middle">D-ale</text>
+  <text x="310" y="470" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#8b4513" text-anchor="middle">Carnavalului</text>
+  <text x="310" y="510" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">I. L. Caragiale</text>
+
+  <!-- Carte 12: Rebreanu - Adam și Eva -->
+  <rect x="380" y="380" width="100" height="160" fill="#b39a8a" stroke="#8b4513" stroke-width="2" rx="4"/>
+  <rect x="382" y="382" width="96" height="156" fill="#cbbaa4" stroke="#8b4513" stroke-width="1"/>
+  <text x="430" y="450" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#8b4513" text-anchor="middle">Adam și Eva</text>
+  <text x="430" y="510" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">L. Rebreanu</text>
+
+</svg>

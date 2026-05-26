@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    font-family: Georgia, serif;
+    background-color: #f5f1e8;
+    padding: 20px;
+    text-align: center;
+}
+h2 {
+    color: #8b4513;
+    border-bottom: 3px solid #d4a574;
+    padding-bottom: 10px;
+}
+p {
+    color: #333;
+    font-size: 1.1em;
+    margin: 15px 0;
+}
+.info {
+    background-color: #fff8dc;
+    padding: 15px;
+    border-left: 4px solid gold;
+    border-radius: 4px;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: left;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🗺️ Harta Interactivă a Cărților Clasice</h2>
+
+<p><strong>Apasă pe zona dorită pentru a afla mai multe despre carte:</strong></p>
+
+<img src="carti.svg" usemap="#carti" style="border: 2px solid #8b4513; border-radius: 8px; max-width: 100%;">
+
+<map name="carti">
+
+    <!-- RÂNDUL 1 -->
+
+    <!-- Carte 1: Creangă - Amintiri din copilărie -->
+    <area shape="rect" coords="20,20,120,180"
+          href="Amintiri-din-copilarie.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte1.html'"
+          alt="Amintiri din copilărie - Ion Creangă">
+
+    <!-- Carte 2: Zamfirescu - Viață la țară -->
+    <area shape="rect" coords="140,20,240,180"
+          href="Viata-la-Tara.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte2.html'"
+          alt="Viață la Țară - Duiliu Zamfirescu">
+
+    <!-- Carte 3: Caragiale - O Noapte Furtuoasă -->
+    <area shape="rect" coords="260,20,360,180"
+          href="O-Noapte-Furtunoasa.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte3.html'"
+          alt="O Noapte Furtuoasă - Ion Luca Caragiale">
+
+    <!-- Carte 4: Rebreanu - Ion -->
+    <area shape="rect" coords="380,20,480,180"
+          href="Ion-Rebreanu.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte4.html'"
+          alt="Ion - Liviu Rebreanu">
+
+    <!-- RÂNDUL 2 -->
+
+    <!-- Carte 5: Creangă - Harap Alb -->
+    <area shape="rect" coords="20,200,120,360"
+          href="Harap-Alb.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte5.html'"
+          alt="Harap Alb - Ion Creangă">
+
+    <!-- Carte 6: Zamfirescu - Țanase Scatiu -->
+    <area shape="rect" coords="140,200,240,360"
+          href="Tanase-Scatiu.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte6.html'"
+          alt="Țanase Scatiu - Duiliu Zamfirescu">
+
+    <!-- Carte 7: Caragiale - O Scrisoare Pierdută -->
+    <area shape="rect" coords="260,200,360,360"
+          href="O-Scrisoare-Pierduta.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte7.html'"
+          alt="O Scrisoare Pierdută - Ion Luca Caragiale">
+
+    <!-- Carte 8: Rebreanu - Pădurea spânzuraților -->
+    <area shape="rect" coords="380,200,480,360"
+          href="Padurea-spanzuratilor.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte8.html'"
+          alt="Pădurea spânzuraților - Liviu Rebreanu">
+
+    <!-- RÂNDUL 3 -->
+
+    <!-- Carte 9: Creangă - Povești -->
+    <area shape="rect" coords="20,380,120,540"
+          href="Povestiri-Creanga.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte9.html'"
+          alt="Povești - Ion Creangă">
+
+    <!-- Carte 10: Zamfirescu - Anna -->
+    <area shape="rect" coords="140,380,240,540"
+          href="Anna.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte10.html'"
+          alt="Anna - Duiliu Zamfirescu">
+
+    <!-- Carte 11: Caragiale - D-ale Carnavalului -->
+    <area shape="rect" coords="260,380,360,540"
+          href="D-ale-Carnavalului.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte11.html'"
+          alt="D-ale Carnavalului - Ion Luca Caragiale">
+
+    <!-- Carte 12: Rebreanu - Adam și Eva -->
+    <area shape="rect" coords="380,380,480,540"
+          href="Adam-si-Eva.html"
+          target="continut"
+          onclick="parent.subsol.location='subsol_carte12.html'"
+          alt="Adam și Eva - Liviu Rebreanu">
+
+</map>
+
+<div class="info">
+    <h3 style="color: #8b4513; margin-top: 0;">Cum funcționează harta:</h3>
+    <ul style="text-align: left; color: #555;">
+        <li><strong>Fiecare carte</strong> din această imagine este o zonă clicabilă</li>
+        <li><strong>Pune mouse-ul</strong> peste orice carte pentru a vedea titlul</li>
+        <li><strong>Clic pe carte</strong> pentru a deschide pagina dedicată cărții</li>
+        <li><strong>Informații suplimentare</strong> se vor afișa în zona footer</li>
+        <li><strong>Link înapoi</strong> la autor se află pe fiecare pagină de carte</li>
+    </ul>
+</div>
+
+</body>
+</html>
